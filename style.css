@@ -24,7 +24,7 @@ body {
 #game-container {
     position: relative;
     width: 100%;
-    flex-grow: 1; /* Fills remaining height */
+    height: 75vh;
     background: #e0f2f1;
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.2);

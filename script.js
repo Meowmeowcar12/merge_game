@@ -8,16 +8,16 @@ const Engine = Matter.Engine,
 // Progression
 const ANIMALS = [
     { name: 'Ant', emoji: '🐜', size: 10, color: '#ffb7b2' },
-    { name: 'Caterpillar', emoji: '🐛', size: 16, color: '#ffdac1' },
-    { name: 'Mouse', emoji: '🐁', size: 23, color: '#e2f0cb' },
-    { name: 'Frog', emoji: '🐸', size: 33, color: '#b5ead7' },
-    { name: 'Snake', emoji: '🐍', size: 43, color: '#c7ceea' },
-    { name: 'Eagle', emoji: '🦅', size: 56, color: '#f0e6ef' },
-    { name: 'Fox', emoji: '🦊', size: 70, color: '#ffd3b6' },
-    { name: 'Wolf', emoji: '🐺', size: 86, color: '#d4a5a5' },
-    { name: 'Bear', emoji: '🐻', size: 106, color: '#9d8189' },
-    { name: 'Tiger', emoji: '🐯', size: 130, color: '#f4a261' },
-    { name: 'Elephant', emoji: '🐘', size: 160, color: '#e9c46a' }
+    { name: 'Caterpillar', emoji: '🐛', size: 12, color: '#ffdac1' },
+    { name: 'Mouse', emoji: '🐁', size: 13, color: '#e2f0cb' },
+    { name: 'Frog', emoji: '🐸', size: 15, color: '#b5ead7' },
+    { name: 'Snake', emoji: '🐍', size: 18, color: '#c7ceea' },
+    { name: 'Eagle', emoji: '🦅', size: 20, color: '#f0e6ef' },
+    { name: 'Fox', emoji: '🦊', size: 23, color: '#ffd3b6' },
+    { name: 'Wolf', emoji: '🐺', size: 27, color: '#d4a5a5' },
+    { name: 'Bear', emoji: '🐻', size: 31, color: '#9d8189' },
+    { name: 'Tiger', emoji: '🐯', size: 35, color: '#f4a261' },
+    { name: 'Elephant', emoji: '🐘', size: 41, color: '#e9c46a' }
 ];
 
 let engine;
